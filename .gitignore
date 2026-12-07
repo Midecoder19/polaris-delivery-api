@@ -1,0 +1,39 @@
+# Compiled output
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Build artifacts
+!**/src/main/**
+!**/src/test/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+.factorypath
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+
+# H2 database files (file-based persistence)
+data/
+*.mv.db
+*.trace.db
+*.h2.db
+
+# Maven
+.mvn/
+
+# Local environment / secrets
+.env
+*.local.properties
